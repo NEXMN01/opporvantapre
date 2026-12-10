@@ -1,0 +1,489 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OPPORVANTA | Digital Services & Opportunities</title>
+
+<style>
+:root {
+    --green: #087443;
+    --dark: #06452e;
+    --gold: #d9aa32;
+    --light: #f4faf6;
+    --text: #26382e;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: var(--text);
+    background: white;
+    line-height: 1.6;
+}
+
+/* HEADER */
+header {
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    box-shadow: 0 2px 12px rgba(0,0,0,.05);
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    color: var(--green);
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: var(--gold);
+}
+
+header a {
+    text-decoration: none;
+    color: var(--green);
+    font-weight: bold;
+}
+
+/* HERO */
+.hero {
+    padding: 85px 7%;
+    background: linear-gradient(120deg, #06452e, #087443);
+    color: white;
+    text-align: center;
+}
+
+.hero .tagline {
+    color: #f4d77c;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.hero h1 {
+    font-size: clamp(34px, 5vw, 55px);
+    margin: 15px 0;
+    line-height: 1.15;
+}
+
+.hero p {
+    max-width: 700px;
+    margin: 0 auto 25px;
+    color: #e2eee7;
+    font-size: 17px;
+}
+
+.hero-btn {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--dark);
+    padding: 13px 27px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* SERVICES */
+.services {
+    padding: 75px 7%;
+    background: var(--light);
+}
+
+.heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.heading small {
+    color: var(--green);
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.heading h2 {
+    font-size: 34px;
+    color: var(--dark);
+    margin: 8px 0;
+}
+
+.heading p {
+    color: #69766e;
+    max-width: 650px;
+    margin: auto;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.service-card {
+    background: white;
+    padding: 27px;
+    border-radius: 15px;
+    border: 1px solid #e1ece5;
+    transition: .3s;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--green);
+    box-shadow: 0 12px 25px rgba(0,70,40,.09);
+}
+
+.icon {
+    width: 55px;
+    height: 55px;
+    background: #e6f5ec;
+    border-radius: 13px;
+    display: grid;
+    place-items: center;
+    font-size: 27px;
+    margin-bottom: 17px;
+}
+
+.service-card h3 {
+    color: var(--dark);
+    margin-bottom: 9px;
+    font-size: 19px;
+}
+
+.service-card p {
+    color: #69766e;
+    font-size: 14px;
+}
+
+/* WHY US */
+.why-us {
+    padding: 65px 7%;
+    text-align: center;
+}
+
+.why-us h2 {
+    color: var(--dark);
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.benefits {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.benefit {
+    background: var(--light);
+    padding: 16px 25px;
+    border-radius: 10px;
+    color: var(--green);
+    font-weight: bold;
+}
+
+/* CONTACT */
+.contact {
+    padding: 65px 7%;
+    background: var(--dark);
+    color: white;
+    text-align: center;
+}
+
+.contact h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.contact p {
+    color: #dcebe2;
+    margin-bottom: 25px;
+}
+
+.contact-details {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-bottom: 25px;
+}
+
+.contact-details a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.whatsapp-btn {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--dark);
+    padding: 13px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* FOOTER */
+footer {
+    background: #032e1e;
+    color: #dcebe2;
+    text-align: center;
+    padding: 22px;
+    font-size: 13px;
+}
+
+footer span {
+    color: var(--gold);
+}
+
+/* MOBILE */
+@media(max-width: 850px) {
+    .service-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 600px) {
+    header {
+        padding: 16px 5%;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .hero {
+        padding: 65px 6%;
+    }
+
+    .services {
+        padding: 55px 5%;
+    }
+
+    .service-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .heading h2 {
+        font-size: 28px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="logo">OPPORVANTA<span>.</span></div>
+    <a href="#contact">Contact Us</a>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <div class="tagline">Digital Services & Opportunities</div>
+
+    <h1>Your Opportunities.<br>Our Support.</h1>
+
+    <p>
+        We help students, job seekers, individuals and businesses
+        discover opportunities and access useful digital services.
+        We make your digital journey easier.
+    </p>
+
+    <a href="#services" class="hero-btn">Explore Our Services</a>
+</section>
+
+<!-- SERVICES SECTION -->
+<section class="services" id="services">
+
+    <div class="heading">
+        <small>WHAT WE OFFER</small>
+        <h2>Our Services</h2>
+        <p>
+            Explore our services and find the support you need
+            for your education, career and business.
+        </p>
+    </div>
+
+    <div class="service-grid">
+
+        <div class="service-card">
+            <div class="icon">💼</div>
+            <h3>Job Opportunities</h3>
+            <p>
+                Discover job vacancies and career opportunities
+                from different organizations.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <div class="icon">🎓</div>
+            <h3>Scholarships</h3>
+            <p>
+                Find local and international scholarships
+                for your education.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <div class="icon">📚</div>
+            <h3>Internships & Training</h3>
+            <p>
+                Discover internships, courses and professional
+                training opportunities.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <div class="icon">📄</div>
+            <h3>CV & Resume Creation</h3>
+            <p>
+                Professional CV and resume preparation
+                for your job applications.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <div class="icon">✉️</div>
+            <h3>Cover Letter Writing</h3>
+            <p>
+                Get support creating clear and professional
+                cover letters.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <div class="icon">🎨</div>
+            <h3>Graphic Design</h3>
+            <p>
+                Creative posters, flyers, logos and
+                business designs.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <div class="icon">⌨️</div>
+            <h3>Document Services</h3>
+            <p>
+                Document typing, formatting, editing
+                and presentation preparation.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <div class="icon">💻</div>
+            <h3>Website Creation</h3>
+            <p>
+                Modern websites for businesses,
+                organizations and individuals.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <div class="icon">📱</div>
+            <h3>Social Media Management</h3>
+            <p>
+                Social media content, page support
+                and digital promotion.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <div class="icon">🏛️</div>
+            <h3>Government Online Services</h3>
+            <p>
+                Guidance with eligible online services
+                such as Irembo, RSSB and RRA.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <div class="icon">📊</div>
+            <h3>Business Digital Support</h3>
+            <p>
+                Business profiles, invoices, quotations
+                and other digital business documents.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <div class="icon">🌍</div>
+            <h3>Translation & Proofreading</h3>
+            <p>
+                English–Kinyarwanda translation,
+                editing and proofreading support.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="why-us">
+    <h2>Why Choose OPPORVANTA?</h2>
+
+    <div class="benefits">
+        <div class="benefit">✓ Professional Support</div>
+        <div class="benefit">✓ Reliable Services</div>
+        <div class="benefit">✓ Affordable Solutions</div>
+        <div class="benefit">✓ Easy Communication</div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+
+    <h2>Let's Work Together</h2>
+
+    <p>
+        Have a question or need one of our services?
+        Contact us today.
+    </p>
+
+    <div class="contact-details">
+
+        <a href="https://wa.me/250738450017" target="_blank">
+            WhatsApp: +250 738 450 017
+        </a>
+
+        <a href="https://wa.me/250733926182" target="_blank">
+            WhatsApp: +250 733 926 182
+        </a>
+
+        <a href="mailto:niyomahoromoise@example.com">
+            Email: niyomahoromoise@example.com
+        </a>
+
+    </div>
+
+    <a class="whatsapp-btn"
+       href="https://wa.me/250738450017"
+       target="_blank">
+       Contact Us on WhatsApp
+    </a>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>
+        © 2026 <span>OPPORVANTA</span>.
+        All Rights Reserved.
+    </p>
+
+    <p>Your Opportunities. Our Support. A Brighter Future.</p>
+</footer>
+
+</body>
+</html>
